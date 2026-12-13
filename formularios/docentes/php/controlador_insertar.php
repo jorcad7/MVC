@@ -7,7 +7,7 @@
 <script src="../../../Libs/sweetalert2-8.2.5/sweetalert.min.js"></script>
 
 <?php
-    $obj = new clase_clientes();
+    $obj = new clase_docentes();
     $result=$obj->_insertar(
     $_POST['txt_nombres'],
     $_POST['txt_apellidos'],
@@ -16,13 +16,13 @@
     if($result)
     {
         echo '<script>jQuery(function(){swal({
-            title:"Guardar Cliente", text:"Registro Guardado", type:"success", confirmButtonText:"Aceptar"
+            title:"Guardar Docente", text:"Registro Guardado", type:"success", confirmButtonText:"Aceptar"
         }, function(){location.href="../vistas/crud.php";});});</script>';
     }
     else
     {
         echo '<script>jQuery(function(){swal({
-            title:"Guardar Cliente", text:"Error al Guardar", type:"danger", confirmButtonText:"Aceptar"
+            title:"Guardar Docente", text:"Error al Guardar", type:"danger", confirmButtonText:"Aceptar"
         }, function(){location.href="../vistas/crud.php";});});</script>';
     }
 
